@@ -8,8 +8,8 @@ const orderSchema = new mongoose.Schema({
     status : {type : String , enum : ["pending" , "accepted" , "cancelled" , "shipped"] , default : "pending"},
     orderItems : [
        {
-        car : {type : mongoose.Schema.Types.ObjectId , ref : "Car" },
-        quantity : {type : Number , default : 1}
+        car : { type : mongoose.Schema.Types.ObjectId , ref : "Car" },
+        quantity : { type : Number , default : 1 }
        }
     ]
     

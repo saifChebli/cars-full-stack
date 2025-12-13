@@ -1,0 +1,30 @@
+.passcard{
+    display: flex;
+    margin: 10px 0px;
+}
+.inppass{
+    width: 290px;
+    margin: 0px 10px 0 0;
+}
+#boxinputes{
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: auto;
+    
+}
+.forps{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 0 10px 0;
+}
+#container{
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px  0;
+}
+img{
+    height: 350px;
+}
